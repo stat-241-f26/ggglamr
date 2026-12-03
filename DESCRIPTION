@@ -1,17 +1,19 @@
 Package: ggglamor
-Title: A Package That Makes Plots That Fit The Glamor Of Graphics Specifications.
+Title: A Package That Makes Plots That Fit The Glamor Of Graphics Specifications
 Version: 0.0.0.9000
-Authors@R: 
-    person("Maeve", "Berner", , "maeve.berner1@gmail.com", role = c("aut", "cre")),
-    person("Ezra", "Last", , "first.last@example.com", role = "aut")
+Authors@R:
+    c(
+    person("Maeve", "Berner", email = "maeve.berner1@gmail.com", role = c("aut", "cre")),
+    person("Ezra", "Last", email = "first.last@example.com", role = "aut")
+    )
 Description: What the package does (one paragraph).
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Depends: 
     R (>= 3.5)
 LazyData: true
 Imports: 
     dplyr,
     ggplot2
+Config/roxygen2/version: 8.1.1
