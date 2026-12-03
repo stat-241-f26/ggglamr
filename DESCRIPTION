@@ -1,6 +1,6 @@
-Package: ggglamor
+Package: ggglamr
 Title: A Package That Makes Plots That Fit The Glamor Of Graphics Specifications
-Version: 0.0.0.9000
+Version: 0.0.0.9001
 Authors@R:
     c(
     person("Maeve", "Berner", email = "maeve.berner1@gmail.com", role = c("aut", "cre")),
