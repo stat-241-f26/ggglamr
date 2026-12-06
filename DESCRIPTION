@@ -13,8 +13,12 @@ Roxygen: list(markdown = TRUE)
 Depends: 
     R (>= 3.5)
 LazyData: true
-Imports: 
-    dplyr,
+Imports:
+    curl,
     ggplot2,
-    showtext
+    jsonlite,
+    showtext,
+    sysfonts
 Config/roxygen2/version: 8.1.1
+Suggests: 
+    dplyr

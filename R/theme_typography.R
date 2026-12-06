@@ -40,9 +40,9 @@
 #'  ggplot2::theme_classic() +
 #'  ggplot2::theme(
 #'    legend.position = "none",
-#'    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1),
+#'    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +
 #'    theme_typography()
-#'  )
+#'  
 #' 
 #' typography
 #' 
@@ -70,7 +70,37 @@
 #'  )
 #' 
 #'  notypography
-
+#' 
+#' # supply different font sizes, color, and font
+#' 
+#' typography2 <- CDCUSREGIONS |> 
+#'  dplyr::filter(YearStart == "2016") |>
+#'  ggplot2::ggplot(ggplot2::aes(
+#'    x = stats::reorder(LocationDesc, DataValue), 
+#'    y = DataValue, 
+#'    fill = stats::reorder(LocationDesc, DataValue)
+#'  )) + 
+#'  ggplot2::geom_col(color = "black") +
+#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1)) +
+#'  ggplot2::labs(
+#'    x = "State or Territory", 
+#'    y = "Percentage Prevalence of Smoking", 
+#'    title = "Percentage Prevalence of Smoking in The US in 2016",
+#'    subtitle = "Data Was Collected By The Center For Disease Control",
+#'    caption = "Every State And Territory is Represented"
+#'  ) + 
+#'  ggplot2::theme_classic() +
+#'  ggplot2::theme(
+#'    legend.position = "none",
+#'    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +
+#'    theme_typography(titlefontname = "Playfair Display", 
+#'                     titlefontfamily = "playfair", 
+#'                     titlesize = 16, 
+#'                     color = "#2B2D42", 
+#'                     facetitle = "bold.italic")
+#'  
+#' 
+#' typography2
 
 theme_typography <- function(titlefontname = "Lora", 
                             titlefontfamily = "Lora", 
@@ -85,6 +115,10 @@ theme_typography <- function(titlefontname = "Lora",
                             facetext = "plain",
                             color = "black",
                                   ...) {
+  
+  if(!requireNamespace("jsonlite", quietly = TRUE) || 
+    !requireNamespace("curl", quietly = TRUE))
+  {stop("Error: Packages 'jsonlite' and curl' are required to download google fonts.")}
   
   if(!is.numeric(titlesize) |
      is.na(titlesize) |
@@ -136,9 +170,12 @@ theme_typography <- function(titlefontname = "Lora",
   if(!is.character(color))
   {stop("Error: color has to be a character vector corresponding to color.")}
 
-  showtext::font_add_google(name = titlefontname, family = titlefontfamily)
 
-  showtext::font_add_google(name = axisfontname, family = axisfontfamily)
+  sysfonts::font_add_google(name = titlefontname, family = titlefontfamily)
+
+  sysfonts::font_add_google(name = axisfontname, family = axisfontfamily)
+
+  showtext::showtext_auto()
 
   ggplot2::theme(
     plot.title = ggplot2::element_text(family = titlefontfamily,

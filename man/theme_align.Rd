@@ -7,7 +7,7 @@
 theme_align(...)
 }
 \arguments{
-\item{...}{addition arguements passed to theme()}
+\item{...}{additional arguements passed to theme()}
 }
 \value{
 A theme arguement.
