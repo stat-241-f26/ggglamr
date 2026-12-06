@@ -2,7 +2,7 @@
 % Please edit documentation in R/theme_align.R
 \name{theme_align}
 \alias{theme_align}
-\title{Align A Ggplot Object With The Plot}
+\title{Align Ggplot Titles, Subtitles, and Captions With The Plot}
 \usage{
 theme_align(...)
 }
@@ -13,7 +13,7 @@ theme_align(...)
 A theme arguement.
 }
 \description{
-Align A Ggplot Object With The Plot
+Align Ggplot Titles, Subtitles, and Captions With The Plot
 }
 \examples{
 # default behaviour

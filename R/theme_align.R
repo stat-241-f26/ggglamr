@@ -1,8 +1,8 @@
-#'Align A Ggplot Object With The Plot
+#'Align Ggplot Titles, Subtitles, and Captions With The Plot
 #'
 #'
 #' @returns A theme arguement.
-#' @param ... addition arguements passed to theme()
+#' @param ... additional arguements passed to theme()
 #' @export
 #'
 #' @examples
