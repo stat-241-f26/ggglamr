@@ -45,7 +45,7 @@ theme_typography(
 
 \item{color}{a character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".}
 
-\item{...}{additional arguements passed to theme()}
+\item{...}{Additional arguements passed to theme().}
 }
 \value{
 A theme arguement.
@@ -72,7 +72,7 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
    title = "Percentage Prevalence of Smoking in The US in 2023",
    subtitle = "Data Was Collected By The Center For Disease Control",
    caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
- )
+ ) +
  ggplot2::theme(
    legend.position = "none",
    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +

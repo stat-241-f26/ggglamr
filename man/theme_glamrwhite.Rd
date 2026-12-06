@@ -4,10 +4,21 @@
 \alias{theme_glamrwhite}
 \title{Removes Gridlines and Sets Background to an Offwhite Color}
 \usage{
-theme_glamrwhite(...)
+theme_glamrwhite(
+  offwhite = TRUE,
+  linewidth = 1,
+  secondarycolor = "#2B2D42",
+  ...
+)
 }
 \arguments{
-\item{...}{additional arguements passed to theme()}
+\item{offwhite}{A logical vector. TRUE returns a plot with an "#fefef8" colored background, FALSE returns a plot with the default white background. Default is TRUE.}
+
+\item{linewidth}{A numeric vector larger than 0 that changes the size of tick marks and axis lines. Default is 1.}
+
+\item{secondarycolor}{A character vector that corresponds to a color. Default is "#2B2D42".}
+
+\item{...}{Additional arguements passed to theme().}
 }
 \value{
 A theme arguement.
@@ -42,8 +53,8 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
    plot.caption = ggplot2::element_text(size = 8),
    legend.position = "none",
    axis.title = ggplot2::element_text(size = 10),
-   axis.text.x = ggplot2::element_text(size = 8, color = "black", angle = 45, hjust = 1),
-  axis.text.y = ggplot2::element_text(size = 8, color = "black")
+   axis.text.x = ggplot2::element_text(size = 8, angle = 45, hjust = 1),
+  axis.text.y = ggplot2::element_text(size = 8)
  )
 
 print(glamrwhite)

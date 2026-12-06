@@ -4,12 +4,20 @@
 \alias{theme_glamrblack}
 \title{Removes Gridlines and Sets Background To A Dark Grey Color}
 \usage{
-theme_glamrblack(...)
+theme_glamrblack(grey = TRUE, linewidth = 1, secondarycolor = "#fefef8", ...)
 }
 \arguments{
-\item{...}{additional arguements passed to theme()}
+\item{grey}{A logical vector. TRUE returns a plot with a "#2B2D42" colored background, FALSE returns a plot with a "#000000" colored background. Default is TRUE.}
+
+\item{linewidth}{A numeric vector larger than 0 that changes the size of tick marks and axis lines. Default is 1.}
+
+\item{secondarycolor}{A character vector that corresponds to a color. Default is "#fefef8".}
+
+\item{...}{Additional arguements passed to theme().}
 }
 \value{
+A theme arguement.
+
 A theme arguement.
 }
 \description{
@@ -37,13 +45,13 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
  ) +
   theme_glamrblack() +
  ggplot2::theme(
-   plot.title = ggplot2::element_text(size = 12, color = "#fefef8"), 
-   plot.subtitle = ggplot2::element_text(size = 10, color = "#fefef8"), 
-   plot.caption = ggplot2::element_text(size = 8, color = "#fefef8"),
+   plot.title = ggplot2::element_text(size = 12), 
+   plot.subtitle = ggplot2::element_text(size = 10), 
+   plot.caption = ggplot2::element_text(size = 8),
    legend.position = "none",
-   axis.title = ggplot2::element_text(size = 10, color = "#fefef8"),
-   axis.text.x = ggplot2::element_text(size = 8, color = "#fefef8", angle = 45, hjust = 1),
-  axis.text.y = ggplot2::element_text(size = 8, color = "#fefef8")
+   axis.title = ggplot2::element_text(size = 10),
+   axis.text.x = ggplot2::element_text(size = 8, angle = 45, hjust = 1),
+  axis.text.y = ggplot2::element_text(size = 8)
  )
 
 print(glamrblack)

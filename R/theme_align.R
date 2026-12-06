@@ -71,7 +71,8 @@
 #'  print(unaligned)
 
 
-theme_align <- function(alignment = "plot") {
+theme_align <- function(alignment = "plot", 
+                        ...) {
 
   validalign <- c("plot", "panel")
 
@@ -82,7 +83,6 @@ theme_align <- function(alignment = "plot") {
   ggplot2::theme(
     plot.title.position = alignment,
     plot.caption.position = alignment,
-    plot.subtitle = alignment,
     ...
   )
 }

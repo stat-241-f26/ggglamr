@@ -4,10 +4,12 @@
 \alias{theme_align}
 \title{Align Ggplot Titles, Subtitles, and Captions With The Plot}
 \usage{
-theme_align(...)
+theme_align(alignment = "plot", ...)
 }
 \arguments{
-\item{...}{additional arguements passed to theme()}
+\item{alignment}{A character vector that changes title position. Accepts "plot" or "panel". Default is "plot".}
+
+\item{...}{Additional arguements passed to theme().}
 }
 \value{
 A theme arguement.

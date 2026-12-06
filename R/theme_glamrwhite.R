@@ -74,7 +74,7 @@
 #'  print(defaultggplot)
 
 
-theme_glamrblack <- function(offwhite = TRUE, 
+theme_glamrwhite <- function(offwhite = TRUE, 
                              linewidth = 1, 
                              secondarycolor = "#2B2D42", 
                             ...) {
