@@ -14,7 +14,7 @@
 #' @param axistextsize a numeric vector of any length greater than zero. Default is 4 less than title size.
 #' @param facetitle a character vector that changes the text style of title, caption, and subtitle. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.
 #' @param facetext a character vector that changes the text style of axis titles and text. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.
-#' @param color a character vector with a length of one. Element represents the color of the plot's text. Default is black.
+#' @param color a character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".
 #' @param ... additional arguements passed to theme()
 #' 
 #' @export
@@ -96,7 +96,7 @@
 #'    theme_typography(titlefontname = "Playfair Display", 
 #'                     titlefontfamily = "playfair", 
 #'                     titlesize = 16, 
-#'                     color = "#2B2D42", 
+#'                     color = "Steelblue", 
 #'                     facetitle = "bold.italic")
 #'  
 #' 
@@ -113,7 +113,7 @@ theme_typography <- function(titlefontname = "Lora",
                             axistextsize = titlesize - 4,
                             facetitle = "plain",
                             facetext = "plain",
-                            color = "black",
+                            color = "#2B2D42",
                                   ...) {
   
   if(!requireNamespace("jsonlite", quietly = TRUE) || 

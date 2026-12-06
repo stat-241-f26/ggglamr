@@ -16,7 +16,7 @@ theme_typography(
   axistextsize = titlesize - 4,
   facetitle = "plain",
   facetext = "plain",
-  color = "black",
+  color = "#2B2D42",
   ...
 )
 }
@@ -43,7 +43,7 @@ theme_typography(
 
 \item{facetext}{a character vector that changes the text style of axis titles and text. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.}
 
-\item{color}{a character vector with a length of one. Element represents the color of the plot's text. Default is black.}
+\item{color}{a character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".}
 
 \item{...}{additional arguements passed to theme()}
 }
@@ -130,7 +130,7 @@ typography2 <- CDCUSREGIONS |>
    theme_typography(titlefontname = "Playfair Display", 
                     titlefontfamily = "playfair", 
                     titlesize = 16, 
-                    color = "#2B2D42", 
+                    color = "Steelblue", 
                     facetitle = "bold.italic")
  
 
