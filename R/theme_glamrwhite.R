@@ -36,7 +36,7 @@
 #'   axis.text.y = ggplot2::element_text(size = 8, color = "black")
 #'  )
 #' 
-#' glamrwhite
+#' print(glamrwhite)
 #' 
 #' # a plot without theme_glamrwhite
 #' defaultggplot <- CDCUSREGIONS |> 
@@ -68,7 +68,7 @@
 #'   axis.text.y = ggplot2::element_text(size = 8, color = "black")
 #'  )
 #' 
-#'  defaultggplot
+#'  print(defaultggplot)
 
 
 theme_glamrwhite <- function(...) {
@@ -78,6 +78,7 @@ theme_glamrwhite <- function(...) {
     axis.line = ggplot2::element_line(color = "#2B2D42"),
     plot.background = ggplot2::element_rect(fill = "#fefef8", color = NA),
     panel.background = ggplot2::element_rect(fill = "#fefef8", color = NA),
-    ...
-  )
+    axis.ticks = ggplot2::element_line(color = "#2B2D42", linewidth = 1)
+  ) +
+    ggplot2::theme(...)
 }

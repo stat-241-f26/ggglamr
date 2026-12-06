@@ -46,7 +46,7 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
   axis.text.y = ggplot2::element_text(size = 8, color = "black")
  )
 
-glamrwhite
+print(glamrwhite)
 
 # a plot without theme_glamrwhite
 defaultggplot <- CDCUSREGIONS |> 
@@ -78,5 +78,5 @@ ggplot2::theme_classic() +
   axis.text.y = ggplot2::element_text(size = 8, color = "black")
  )
 
- defaultggplot
+ print(defaultggplot)
 }

@@ -36,7 +36,7 @@
 #'  ) +
 #' theme_align()
 #' 
-#' aligned
+#' print(aligned)
 #' 
 #' # a plot without theme_align
 #' unaligned <- CDCUSREGIONS |> 
@@ -67,7 +67,7 @@
 #'   axis.text.y = ggplot2::element_text(size = 8, color = "black")
 #'  )
 #' 
-#'  unaligned
+#'  print(unaligned)
 
 
 theme_align <- function(...) {

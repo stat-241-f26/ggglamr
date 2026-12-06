@@ -79,7 +79,7 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
    theme_typography()
  
 
-typography
+print(typography)
 
 # a plot without theme_typography
 notypography <- CDCUSREGIONS |> 
@@ -105,7 +105,7 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)
  )
 
- notypography
+ print(notypography)
 
 # supply different font sizes, color, and font
 
@@ -137,5 +137,5 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
                     facetitle = "bold.italic")
  
 
-typography2
+print(typography2)
 }

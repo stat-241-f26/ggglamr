@@ -46,7 +46,7 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
  ) +
 theme_align()
 
-aligned
+print(aligned)
 
 # a plot without theme_align
 unaligned <- CDCUSREGIONS |> 
@@ -77,5 +77,5 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
   axis.text.y = ggplot2::element_text(size = 8, color = "black")
  )
 
- unaligned
+ print(unaligned)
 }
