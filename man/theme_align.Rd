@@ -18,22 +18,23 @@ Align Ggplot Titles, Subtitles, and Captions With The Plot
 \examples{
 # default behaviour
 aligned <- CDCUSREGIONS |> 
- dplyr::filter(YearStart == "2016") |>
+ dplyr::filter(YearStart == "2023") |>
+dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
  ggplot2::ggplot(ggplot2::aes(
    x = stats::reorder(LocationDesc, DataValue), 
    y = DataValue, 
    fill = stats::reorder(LocationDesc, DataValue)
  )) + 
  ggplot2::geom_col(color = "black") +
- ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1)) +
+ ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                             expand = ggplot2::expansion(mult = c(0, 0.05))) +
  ggplot2::labs(
    x = "State or Territory", 
    y = "Percentage Prevalence of Smoking", 
-   title = "Percentage Prevalence of Smoking in The US in 2016",
+   title = "Percentage Prevalence of Smoking in The US in 2023",
    subtitle = "Data Was Collected By The Center For Disease Control",
-   caption = "Every State And Territory is Represented"
- ) + 
- ggplot2::theme_classic() +
+   caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
+ ) +
  ggplot2::theme(
    plot.title = ggplot2::element_text(size = 12), 
    plot.subtitle = ggplot2::element_text(size = 10), 
@@ -49,22 +50,23 @@ aligned
 
 # a plot without theme_align
 unaligned <- CDCUSREGIONS |> 
- dplyr::filter(YearStart == "2016") |>
+ dplyr::filter(YearStart == "2023") |>
+dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
  ggplot2::ggplot(ggplot2::aes(
    x = stats::reorder(LocationDesc, DataValue), 
    y = DataValue, 
    fill = stats::reorder(LocationDesc, DataValue)
  )) + 
  ggplot2::geom_col(color = "black") +
- ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1)) +
+ ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                             expand = ggplot2::expansion(mult = c(0, 0.05))) +
  ggplot2::labs(
    x = "State or Territory", 
    y = "Percentage Prevalence of Smoking", 
-   title = "Percentage Prevalence of Smoking in The US in 2016",
+   title = "Percentage Prevalence of Smoking in The US in 2023",
    subtitle = "Data Was Collected By The Center For Disease Control",
-   caption = "Every State And Territory is Represented"
- ) + 
- ggplot2::theme_classic() +
+   caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
+ ) +
  ggplot2::theme(
    plot.title = ggplot2::element_text(size = 12), 
    plot.subtitle = ggplot2::element_text(size = 10), 
