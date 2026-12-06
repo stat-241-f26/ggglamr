@@ -2,7 +2,10 @@
 #'
 #'
 #' @returns A theme arguement.
-#' @param ... additional arguements passed to theme()
+#' @param offwhite A logical vector. TRUE returns a plot with an "#fefef8" colored background, FALSE returns a plot with the default white background. Default is TRUE.
+#' @param linewidth A numeric vector larger than 0 that changes the size of tick marks and axis lines. Default is 1.
+#' @param secondarycolor A character vector that corresponds to a color. Default is "#2B2D42".
+#' @param ... Additional arguements passed to theme().
 #' @export
 #'
 #' @examples
@@ -32,8 +35,8 @@
 #'    plot.caption = ggplot2::element_text(size = 8),
 #'    legend.position = "none",
 #'    axis.title = ggplot2::element_text(size = 10),
-#'    axis.text.x = ggplot2::element_text(size = 8, color = "black", angle = 45, hjust = 1),
-#'   axis.text.y = ggplot2::element_text(size = 8, color = "black")
+#'    axis.text.x = ggplot2::element_text(size = 8, angle = 45, hjust = 1),
+#'   axis.text.y = ggplot2::element_text(size = 8)
 #'  )
 #' 
 #' print(glamrwhite)
@@ -71,14 +74,46 @@
 #'  print(defaultggplot)
 
 
-theme_glamrwhite <- function(...) {
+theme_glamrblack <- function(offwhite = TRUE, 
+                             linewidth = 1, 
+                             secondarycolor = "#2B2D42", 
+                            ...) {
+  
+  
+  if(!is.character(secondarycolor))
+  {stop("Error: Secondary color has to be a character vector corresponding to color.")}
+
+  if(!is.logical(offwhite))
+  {stop("Error: offwhite has to be a logical vector.")}
+
+  if(!is.numeric(linewidth) |
+     is.na(linewidth) |
+     linewidth < 0) 
+    {stop("Error: Linewidth has to be a digit greater than 0.")}
+  
+  if(offwhite) {
+    fillback = "#fefef8"
+  } else {
+    fillback = "#fffefe"
+  }
+  
+
+
+
   ggplot2::theme(
     panel.grid = ggplot2::element_blank(),
     panel.border = ggplot2::element_blank(),
-    axis.line = ggplot2::element_line(color = "#2B2D42"),
-    plot.background = ggplot2::element_rect(fill = "#fefef8", color = NA),
-    panel.background = ggplot2::element_rect(fill = "#fefef8", color = NA),
-    axis.ticks = ggplot2::element_line(color = "#2B2D42", linewidth = 1)
+    axis.line = ggplot2::element_line(linewidth = linewidth, color = secondarycolor),
+    plot.background = ggplot2::element_rect(fill = fillback, color = NA),
+    panel.background = ggplot2::element_rect(fill = fillback, color = NA),
+    axis.ticks = ggplot2::element_line(color = secondarycolor, linewidth = linewidth),
+    plot.title = ggplot2::element_text(color = secondarycolor), 
+    plot.subtitle = ggplot2::element_text(color = secondarycolor), 
+    plot.caption = ggplot2::element_text(color = secondarycolor),
+    axis.title = ggplot2::element_text(color = secondarycolor),
+    axis.text.x = ggplot2::element_text(color = secondarycolor),
+    axis.text.y = ggplot2::element_text(color = secondarycolor)
   ) +
     ggplot2::theme(...)
 }
+

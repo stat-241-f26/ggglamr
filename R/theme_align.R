@@ -2,7 +2,8 @@
 #'
 #'
 #' @returns A theme arguement.
-#' @param ... additional arguements passed to theme()
+#' @param alignment A character vector that changes title position. Accepts "plot" or "panel". Default is "plot".
+#' @param ... Additional arguements passed to theme().
 #' @export
 #'
 #' @examples
@@ -70,10 +71,18 @@
 #'  print(unaligned)
 
 
-theme_align <- function(...) {
+theme_align <- function(alignment = "plot") {
+
+  validalign <- c("plot", "panel")
+
+  if(!is.character(validalign) |
+      (!alignment %in% validalign)) 
+    {stop("Error: Invalid Position. Please choose 'panel' or 'plot'")}
+  
   ggplot2::theme(
-    plot.title.position = "plot",
-    plot.caption.position = "plot",
+    plot.title.position = alignment,
+    plot.caption.position = alignment,
+    plot.subtitle = alignment,
     ...
   )
 }

@@ -2,7 +2,11 @@
 #'
 #'
 #' @returns A theme arguement.
-#' @param ... additional arguements passed to theme()
+#' @returns A theme arguement.
+#' @param grey A logical vector. TRUE returns a plot with a "#2B2D42" colored background, FALSE returns a plot with a "#000000" colored background. Default is TRUE.
+#' @param linewidth A numeric vector larger than 0 that changes the size of tick marks and axis lines. Default is 1.
+#' @param secondarycolor A character vector that corresponds to a color. Default is "#fefef8".
+#' @param ... Additional arguements passed to theme().
 #' @export
 #'
 #' @examples
@@ -27,13 +31,13 @@
 #'  ) +
 #'   theme_glamrblack() +
 #'  ggplot2::theme(
-#'    plot.title = ggplot2::element_text(size = 12, color = "#fefef8"), 
-#'    plot.subtitle = ggplot2::element_text(size = 10, color = "#fefef8"), 
-#'    plot.caption = ggplot2::element_text(size = 8, color = "#fefef8"),
+#'    plot.title = ggplot2::element_text(size = 12), 
+#'    plot.subtitle = ggplot2::element_text(size = 10), 
+#'    plot.caption = ggplot2::element_text(size = 8),
 #'    legend.position = "none",
-#'    axis.title = ggplot2::element_text(size = 10, color = "#fefef8"),
-#'    axis.text.x = ggplot2::element_text(size = 8, color = "#fefef8", angle = 45, hjust = 1),
-#'   axis.text.y = ggplot2::element_text(size = 8, color = "#fefef8")
+#'    axis.title = ggplot2::element_text(size = 10),
+#'    axis.text.x = ggplot2::element_text(size = 8, angle = 45, hjust = 1),
+#'   axis.text.y = ggplot2::element_text(size = 8)
 #'  )
 #' 
 #' print(glamrblack)
@@ -71,14 +75,45 @@
 #'  print(defaultggplot)
 
 
-theme_glamrblack <- function(...) {
+theme_glamrblack <- function(grey = TRUE, 
+                             linewidth = 1, 
+                             secondarycolor = "#fefef8", 
+                            ...) {
+  
+  
+  if(!is.character(secondarycolor))
+  {stop("Error: Secondary color has to be a character vector corresponding to color.")}
+
+  if(!is.logical(grey))
+  {stop("Error: grey has to be a logical vector.")}
+
+  if(!is.numeric(linewidth) |
+     is.na(linewidth) |
+     linewidth < 0) 
+    {stop("Error: Linewidth has to be a digit greater than 0.")}
+  
+  if(grey) {
+    fillback = "#2B2D42"
+  } else {
+    fillback = "#000000"
+  }
+  
+
+
+
   ggplot2::theme(
     panel.grid = ggplot2::element_blank(),
     panel.border = ggplot2::element_blank(),
-    axis.line = ggplot2::element_line(color = "#fefef8"),
-    plot.background = ggplot2::element_rect(fill = "#2B2D42", color = NA),
-    panel.background = ggplot2::element_rect(fill = "#2B2D42", color = NA),
-    axis.ticks = ggplot2::element_line(color = "#fefef8", linewidth = 1)
+    axis.line = ggplot2::element_line(linewidth = linewidth, color = secondarycolor),
+    plot.background = ggplot2::element_rect(fill = fillback, color = NA),
+    panel.background = ggplot2::element_rect(fill = fillback, color = NA),
+    axis.ticks = ggplot2::element_line(color = secondarycolor, linewidth = linewidth),
+    plot.title = ggplot2::element_text(color = secondarycolor), 
+    plot.subtitle = ggplot2::element_text(color = secondarycolor), 
+    plot.caption = ggplot2::element_text(color = secondarycolor),
+    axis.title = ggplot2::element_text(color = secondarycolor),
+    axis.text.x = ggplot2::element_text(color = secondarycolor),
+    axis.text.y = ggplot2::element_text(color = secondarycolor)
   ) +
     ggplot2::theme(...)
 }
