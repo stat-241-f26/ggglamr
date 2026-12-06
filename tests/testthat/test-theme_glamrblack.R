@@ -10,3 +10,9 @@ themeb <- theme_glamrblack(grey = TRUE,
   testthat::expect_equal(themeb$axis.ticks$linewidth, 2)
   testthat::expect_equal(themeb$plot.background$fill, "#2B2D42")
 })
+
+testthat::test_that("errors when theme_glamrblack should", {
+  testthat::expect_error(theme_glamrblack(grey = 123))
+  testthat::expect_error(theme_glamrblack(linewidth = TRUE))
+  testthat::expect_error(theme_glamrblack(secondarycolor = FALSE))
+})
