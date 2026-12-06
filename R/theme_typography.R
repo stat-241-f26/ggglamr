@@ -3,18 +3,18 @@
 #'
 #' @returns A theme arguement.
 #' 
-#' @param titlefontname a character vector that corresponds to a google font name. Default is Lora.
-#' @param titlefontfamily a character vector that corresponds to a google font family. Default is Lora.
-#' @param axisfontname a character vector that corresponds to a google font name. Default is Merriweather.
-#' @param axisfontfamily a character vector that corresponds to a google font family. Default is Merriweather.
-#' @param titlesize a numeric vector of any length greater than zero. Default is 12.
-#' @param subtitlesize a numeric vector of any length greater than zero. Default is 2 less than title size.
-#' @param captionsize a numeric vector of any length greater than zero. Default is 4 less than title size.
-#' @param axissize a numeric vector of any length greater than zero. Default is 2 less than title size.
-#' @param axistextsize a numeric vector of any length greater than zero. Default is 4 less than title size.
-#' @param facetitle a character vector that changes the text style of title, caption, and subtitle. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.
-#' @param facetext a character vector that changes the text style of axis titles and text. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.
-#' @param color a character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".
+#' @param titlefontname A character vector that corresponds to a google font name. Default is Lora.
+#' @param titlefontfamily A character vector that corresponds to a google font family. Default is Lora.
+#' @param axisfontname A character vector that corresponds to a google font name. Default is Merriweather.
+#' @param axisfontfamily A character vector that corresponds to a google font family. Default is Merriweather.
+#' @param titlesize A numeric vector of any length greater than zero. Default is 12.
+#' @param subtitlesize A numeric vector of any length greater than zero. Default is 2 less than title size.
+#' @param captionsize A numeric vector of any length greater than zero. Default is 4 less than title size.
+#' @param axissize A numeric vector of any length greater than zero. Default is 2 less than title size.
+#' @param axistextsize A numeric vector of any length greater than zero. Default is 4 less than title size.
+#' @param facetitle A character vector that changes the text style of title, caption, and subtitle. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.
+#' @param facetext A character vector that changes the text style of axis titles and text. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.
+#' @param color A character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".
 #' @param ... Additional arguements passed to theme().
 #' 
 #' @export

@@ -1,6 +1,6 @@
 #' CDC US Regions Dataset
 #'
-#' A brief description
+#' A joined data set made from the CDC's Chronic Disease Indicators data and a dataset with all U.S. states and their corresponding regions.
 #'
 #' @format A data frame with 275 rows and 4 columns:
 #' \describe{

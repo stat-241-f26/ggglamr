@@ -94,7 +94,7 @@ theme_glamrwhite <- function(offwhite = TRUE,
   if(offwhite) {
     fillback = "#fefef8"
   } else {
-    fillback = "#fffefe"
+    fillback = "#ffffff"
   }
   
 
