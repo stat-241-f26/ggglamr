@@ -5,45 +5,45 @@
 \title{Quickly Make Plot Fonts Easy to Read and Aesthetically Pleasing}
 \usage{
 theme_typography(
-  titlefontname = "Lora",
-  titlefontfamily = "Lora",
-  axisfontname = "Merriweather",
-  axisfontfamily = "Merriweather",
-  titlesize = 12,
-  subtitlesize = titlesize - 2,
-  captionsize = titlesize - 4,
-  axissize = titlesize - 2,
-  axistextsize = titlesize - 4,
-  facetitle = "plain",
-  facetext = "plain",
+  title_font_name = "Lora",
+  title_font_family = "Lora",
+  axis_font_name = "Merriweather",
+  axis_font_family = "Merriweather",
+  title_size = 12,
+  subtitle_size = title_size - 2,
+  caption_size = title_size - 4,
+  axis_size = title_size - 2,
+  axis_text_size = title_size - 4,
+  face_title = "plain",
+  face_text = "plain",
   color = "#2B2D42",
   ...
 )
 }
 \arguments{
-\item{titlefontname}{a character vector that corresponds to a google font name. Default is Lora.}
+\item{title_font_name}{A character vector that corresponds to a google font name. Default is Lora.}
 
-\item{titlefontfamily}{a character vector that corresponds to a google font family. Default is Lora.}
+\item{title_font_family}{A character vector that corresponds to a google font family. Default is Lora.}
 
-\item{axisfontname}{a character vector that corresponds to a google font name. Default is Merriweather.}
+\item{axis_font_name}{A character vector that corresponds to a google font name. Default is Merriweather.}
 
-\item{axisfontfamily}{a character vector that corresponds to a google font family. Default is Merriweather.}
+\item{axis_font_family}{A character vector that corresponds to a google font family. Default is Merriweather.}
 
-\item{titlesize}{a numeric vector of any length greater than zero. Default is 12.}
+\item{title_size}{A numeric vector of any length greater than zero. Default is 12.}
 
-\item{subtitlesize}{a numeric vector of any length greater than zero. Default is 2 less than title size.}
+\item{subtitle_size}{A numeric vector of any length greater than zero. Default is 2 less than title size.}
 
-\item{captionsize}{a numeric vector of any length greater than zero. Default is 4 less than title size.}
+\item{caption_size}{A numeric vector of any length greater than zero. Default is 4 less than title size.}
 
-\item{axissize}{a numeric vector of any length greater than zero. Default is 2 less than title size.}
+\item{axis_size}{A numeric vector of any length greater than zero. Default is 2 less than title size.}
 
-\item{axistextsize}{a numeric vector of any length greater than zero. Default is 4 less than title size.}
+\item{axis_text_size}{A numeric vector of any length greater than zero. Default is 4 less than title size.}
 
-\item{facetitle}{a character vector that changes the text style of title, caption, and subtitle. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.}
+\item{face_title}{A character vector that changes the text style of title, caption, and subtitle. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.}
 
-\item{facetext}{a character vector that changes the text style of axis titles and text. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.}
+\item{face_text}{A character vector that changes the text style of axis titles and text. Accepts ggplot face arguements: plain, italic, bold, bold.italic. Default is plain.}
 
-\item{color}{a character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".}
+\item{color}{A character vector with a length of one. Element represents the color of the plot's text. Default is "#2B2D42".}
 
 \item{...}{Additional arguements passed to theme().}
 }
@@ -108,7 +108,6 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
  print(notypography)
 
 # supply different font sizes, color, and font
-
 typography2 <- CDCUSREGIONS |> 
  dplyr::filter(YearStart == "2023") |>
 dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
@@ -130,11 +129,11 @@ dplyr::filter(!LocationDesc \%in\% c("Kentucky", "Pennsylvania")) |>
  ggplot2::theme(
    legend.position = "none",
    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +
-   theme_typography(titlefontname = "Playfair Display", 
-                    titlefontfamily = "playfair", 
-                    titlesize = 16, 
+   theme_typography(title_font_name = "Playfair Display", 
+                    title_font_family = "playfair", 
+                    title_size = 16, 
                     color = "Steelblue", 
-                    facetitle = "bold.italic")
+                    face_title = "bold.italic")
  
 
 print(typography2)

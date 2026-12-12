@@ -20,6 +20,6 @@ The CDC's Dataset can be found here: \url{https://https://data.cdc.gov/Chronic-D
 CDCUSREGIONS
 }
 \description{
-A brief description
+A joined data set made from the CDC's Chronic Disease Indicators data and a dataset with all U.S. states and their corresponding regions.
 }
 \keyword{datasets}
