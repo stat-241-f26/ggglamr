@@ -1,5 +1,12 @@
 ## code to prepare `DATASET` dataset goes here
-CDC <- utils::read.csv("data-raw/CDC23.csv")
+
+googledrive::drive_deauth()
+file <- "1-dHigf_zPfwKvdpReew17YkT2KexG51G"
+tempcsv <- tempfile(fileext = ".csv")
+
+googledrive::drive_download(googledrive::as_id(file), path = tempcsv, overwrite = TRUE)
+
+CDC <- utils::read.csv(tempcsv)
 
 USRegions <- utils::read.csv("data-raw/USregions.csv")
 

@@ -1,10 +1,11 @@
 #'Removes Gridlines and Sets Background to an Offwhite Color
 #'
+#'Theme_glamr_white sets the plot background to an offwhite color, changes text color to dark grey, and removes gridlines.
 #'
 #' @returns A theme arguement.
 #' @param offwhite A logical vector. TRUE returns a plot with an "#fefef8" colored background, FALSE returns a plot with the default white background. Default is TRUE.
 #' @param linewidth A numeric vector larger than 0 that changes the size of tick marks and axis lines. Default is 1.
-#' @param secondarycolor A character vector that corresponds to a color. Default is "#2B2D42".
+#' @param secondary_color A character vector that corresponds to a color. Default is "#2B2D42".
 #' @param ... Additional arguements passed to theme().
 #' @export
 #'
@@ -28,7 +29,7 @@
 #'    subtitle = "Data Was Collected By The Center For Disease Control",
 #'    caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
 #'  ) +
-#'   theme_glamrwhite() +
+#'   theme_glamr_white() +
 #'  ggplot2::theme(
 #'    plot.title = ggplot2::element_text(size = 12), 
 #'    plot.subtitle = ggplot2::element_text(size = 10), 
@@ -74,13 +75,13 @@
 #'  print(defaultggplot)
 
 
-theme_glamrwhite <- function(offwhite = TRUE, 
+theme_glamr_white <- function(offwhite = TRUE, 
                              linewidth = 1, 
-                             secondarycolor = "#2B2D42", 
+                             secondary_color = "#2B2D42", 
                             ...) {
   
   
-  if(!is.character(secondarycolor))
+  if(!is.character(secondary_color))
   {stop("Error: Secondary color has to be a character vector corresponding to color.")}
 
   if(!is.logical(offwhite))
@@ -92,9 +93,9 @@ theme_glamrwhite <- function(offwhite = TRUE,
     {stop("Error: Linewidth has to be a digit greater than 0.")}
   
   if(offwhite) {
-    fillback = "#fefef8"
+    fill_back = "#fefef8"
   } else {
-    fillback = "#ffffff"
+    fill_back = "#ffffff"
   }
   
 
@@ -103,16 +104,16 @@ theme_glamrwhite <- function(offwhite = TRUE,
   ggplot2::theme(
     panel.grid = ggplot2::element_blank(),
     panel.border = ggplot2::element_blank(),
-    axis.line = ggplot2::element_line(linewidth = linewidth, color = secondarycolor),
-    plot.background = ggplot2::element_rect(fill = fillback, color = NA),
-    panel.background = ggplot2::element_rect(fill = fillback, color = NA),
-    axis.ticks = ggplot2::element_line(color = secondarycolor, linewidth = linewidth),
-    plot.title = ggplot2::element_text(color = secondarycolor), 
-    plot.subtitle = ggplot2::element_text(color = secondarycolor), 
-    plot.caption = ggplot2::element_text(color = secondarycolor),
-    axis.title = ggplot2::element_text(color = secondarycolor),
-    axis.text.x = ggplot2::element_text(color = secondarycolor),
-    axis.text.y = ggplot2::element_text(color = secondarycolor)
+    axis.line = ggplot2::element_line(linewidth = linewidth, color = secondary_color),
+    plot.background = ggplot2::element_rect(fill = fill_back, color = NA),
+    panel.background = ggplot2::element_rect(fill = fill_back, color = NA),
+    axis.ticks = ggplot2::element_line(color = secondary_color, linewidth = linewidth),
+    plot.title = ggplot2::element_text(color = secondary_color), 
+    plot.subtitle = ggplot2::element_text(color = secondary_color), 
+    plot.caption = ggplot2::element_text(color = secondary_color),
+    axis.title = ggplot2::element_text(color = secondary_color),
+    axis.text.x = ggplot2::element_text(color = secondary_color),
+    axis.text.y = ggplot2::element_text(color = secondary_color)
   ) +
     ggplot2::theme(...)
 }

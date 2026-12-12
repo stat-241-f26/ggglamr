@@ -1,6 +1,7 @@
 #'Quickly Make Plot Fonts Easy to Read and Aesthetically Pleasing
 #'
-#'
+#'Theme_typography changes text font, face, size, and color for a plot. It imports google fonts and can change font for both titles and other plot text seperately. Font face for the plot's titles and plot text can both be seperately changed as well. Text size for the plot can be changed in relation to the plot's title size. Color for the entire plot's text is easily changed through the color arguement.
+#' 
 #' @returns A theme arguement.
 #' 
 #' @param title_font_name A character vector that corresponds to a google font name. Default is Lora.
@@ -22,22 +23,23 @@
 #' @examples
 #' # default behaviour
 #' typography <- CDCUSREGIONS |> 
-#'  dplyr::filter(YearStart == "2023") |>
-#' dplyr::filter(!LocationDesc %in% c("Kentucky", "Pennsylvania")) |>
+#' dplyr::filter(LocationDesc == "Texas") |>
 #'  ggplot2::ggplot(ggplot2::aes(
-#'    x = stats::reorder(LocationDesc, DataValue), 
+#'    x = YearStart, 
 #'    y = DataValue, 
-#'    fill = stats::reorder(LocationDesc, DataValue)
+#'    fill = "Steelblue"
 #'  )) + 
-#'  ggplot2::geom_col(color = "black") +
-#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
+#'  ggplot2::geom_point(shape = 21, size = 2, color = "black", fill = "Steelblue") +
+#'  ggplot2::geom_smooth(color = "Steelblue", method = "loess", span = 1.5, se = FALSE) +
+#'  ggplot2::geom_text(ggplot2::aes(x = YearStart, y = DataValue, label = round(DataValue, 1)), 
+#'                                  vjust = -0.8, hjust = 0.5, family = "Lora") +
+#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = .5), 
 #'                              expand = ggplot2::expansion(mult = c(0, 0.05))) +
 #'  ggplot2::labs(
-#'    x = "State or Territory", 
+#'    x = "Year", 
 #'    y = "Percentage Prevalence of Smoking", 
-#'    title = "Percentage Prevalence of Smoking in The US in 2023",
-#'    subtitle = "Data Was Collected By The Center For Disease Control",
-#'    caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
+#'    title = "Percentage Prevalence of Smoking in Oregon from 2019 to 2023",
+#'    subtitle = "Data Was Collected By The Center For Disease Control"
 #'  ) +
 #'  ggplot2::theme(
 #'    legend.position = "none",
@@ -49,48 +51,54 @@
 #' 
 #' # a plot without theme_typography
 #' notypography <- CDCUSREGIONS |> 
-#'  dplyr::filter(YearStart == "2023") |>
-#' dplyr::filter(!LocationDesc %in% c("Kentucky", "Pennsylvania")) |>
+#' dplyr::filter(LocationDesc == "Texas") |>
 #'  ggplot2::ggplot(ggplot2::aes(
-#'    x = stats::reorder(LocationDesc, DataValue), 
+#'    x = YearStart, 
 #'    y = DataValue, 
-#'    fill = stats::reorder(LocationDesc, DataValue)
+#'    fill = "Steelblue"
 #'  )) + 
-#'  ggplot2::geom_col(color = "black") +
-#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
+#'  ggplot2::geom_point(shape = 21, size = 2, color = "black", fill = "Steelblue") +
+#'  ggplot2::geom_smooth(color = "Steelblue", method = "loess", span = 1.5, se = FALSE) +
+#'  ggplot2::geom_text(ggplot2::aes(x = YearStart, y = DataValue, label = round(DataValue, 1)), 
+#'                                  vjust = -0.8, hjust = 0.5) +
+#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = .5), 
 #'                              expand = ggplot2::expansion(mult = c(0, 0.05))) +
 #'  ggplot2::labs(
-#'    x = "State or Territory", 
+#'    x = "Year", 
 #'    y = "Percentage Prevalence of Smoking", 
-#'    title = "Percentage Prevalence of Smoking in The US in 2023",
-#'    subtitle = "Data Was Collected By The Center For Disease Control",
-#'    caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
+#'    title = "Percentage Prevalence of Smoking in Oregon from 2019 to 2023",
+#'    subtitle = "Data Was Collected By The Center For Disease Control"
 #'  ) +
 #'  ggplot2::theme(
 #'    legend.position = "none",
-#'    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)
-#'  )
+#'    axis.text.x = ggplot2::element_text(angle = 45, hjust = 1))
 #' 
 #'  print(notypography)
 #' 
 #' # supply different font sizes, color, and font
 #' typography2 <- CDCUSREGIONS |> 
-#'  dplyr::filter(YearStart == "2023") |>
-#' dplyr::filter(!LocationDesc %in% c("Kentucky", "Pennsylvania")) |>
+#' dplyr::filter(LocationDesc == "Texas") |>
 #'  ggplot2::ggplot(ggplot2::aes(
-#'    x = stats::reorder(LocationDesc, DataValue), 
+#'    x = YearStart, 
 #'    y = DataValue, 
-#'    fill = stats::reorder(LocationDesc, DataValue)
+#'    fill = "Steelblue"
 #'  )) + 
-#'  ggplot2::geom_col(color = "black") +
-#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
+#'  ggplot2::geom_point(shape = 21, size = 2, color = "black", fill = "Steelblue") +
+#'  ggplot2::geom_smooth(color = "Steelblue", method = "loess", span = 1.5, se = FALSE) +
+#'  ggplot2::geom_text(ggplot2::aes(x = YearStart, 
+#'                                  y = DataValue, 
+#'                                  label = round(DataValue, 1)), 
+#'                                  vjust = -0.8, 
+#'                                  hjust = 0.5, 
+#'                                  family = "playfair", 
+#'                                  color = "Steelblue") +
+#'  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = .5), 
 #'                              expand = ggplot2::expansion(mult = c(0, 0.05))) +
 #'  ggplot2::labs(
-#'    x = "State or Territory", 
+#'    x = "Year", 
 #'    y = "Percentage Prevalence of Smoking", 
-#'    title = "Percentage Prevalence of Smoking in The US in 2023",
-#'    subtitle = "Data Was Collected By The Center For Disease Control",
-#'    caption = "Every State And Territory Except For Kentucky and Pennsylvania is Represented."
+#'    title = "Percentage Prevalence of Smoking in Oregon from 2019 to 2023",
+#'    subtitle = "Data Was Collected By The Center For Disease Control"
 #'  ) +
 #'  ggplot2::theme(
 #'    legend.position = "none",

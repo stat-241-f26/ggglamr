@@ -15,7 +15,7 @@ theme_align(alignment = "plot", ...)
 A theme arguement.
 }
 \description{
-Align Ggplot Titles, Subtitles, and Captions With The Plot
+Theme_alignment makes it easy to change the position of plot titles, subtitles, and captions according to Glamor Of Graphic specifications.
 }
 \examples{
 # default behaviour

@@ -1,5 +1,6 @@
 #'Align Ggplot Titles, Subtitles, and Captions With The Plot
 #'
+#'Theme_alignment makes it easy to change the position of plot titles, subtitles, and captions according to Glamor Of Graphic specifications.
 #'
 #' @returns A theme arguement.
 #' @param alignment A character vector that changes title position. Accepts "plot" or "panel". Default is "plot".
