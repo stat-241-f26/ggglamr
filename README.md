@@ -1,15 +1,11 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-<img src="man/figures/logo.png" align="right" height="139" />
-
-# ggglamr
+# ggglamr <img src="man/figures/logo.png" align="right" height="139" />
 
 <!-- badges: start -->
 
 <!-- badges: end -->
-
-## Overview
 
 ggglamr is a package that adds a quicker, more concise means of
 producing ggplot plots that conform to [Glamour of
