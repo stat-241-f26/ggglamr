@@ -59,7 +59,7 @@ vignette
 
 ```
 
-### Adding ggglamr
+### Adding ggglamr themes
 Using theme_glamr_white(), you are able to cleanly change the background color, the line thickness, and the background of the graph away from the ggplot defaults. 
 
 ```{r adding ggglamr}
@@ -90,7 +90,7 @@ vignette
 
 ```
 
-### Final touch ups with theme_typography
+### Font upgrades  with theme_typography
 We can make some final changes to the theme to perfect our graph, like removing the legend that is redundant to the x axis labels, and use the theme_typography function to quickly and easily adjust the fonts. 
 
 ```{r finalizing theme}
