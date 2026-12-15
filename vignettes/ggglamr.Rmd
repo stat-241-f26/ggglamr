@@ -5,45 +5,162 @@ vignette: >
   %\VignetteIndexEntry{ggglamr}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
+
 ---
 
 ```{r, include = FALSE}
 knitr::opts_chunk$set(
   collapse = TRUE,
-  comment = "#>"
+  comment = "#>",
+  fig.width = 7,
+  fig.height = 5,
+  out.width = "100%"
 )
 ```
 
+### 12/15/2026
+
+
+## Set up your environment
 ```{r setup}
+library(tidyverse)
 library(ggglamr)
+library(ggglamr)
+
+```
+
+## Visualizations
+### ggplot without ggglamr
+Make a ggplot like normal: Take your data set (in this case CDC data) and filter it so that you are just working with what you want to plot. Then use ggplot2 and map your aesthetics. 
+
+```{r basic ggplot example}
+
 vignette <- CDCUSREGIONS |> 
-  dplyr::filter(LocationDesc == "Oregon") |>
-  ggplot2::ggplot(ggplot2::aes(
+  filter(LocationDesc == "Oregon") |>
+  ggplot(aes(
     x = YearStart, 
     y = DataValue, 
     fill = YearStart
   )) + 
-  ggplot2::geom_col(color = "#2B2D42") +
-  ggplot2::geom_text(ggplot2::aes(label = round(DataValue, 1), y = DataValue + .5), 
-                    size = 5, 
-                    color = "#2B2D42", family = "Lora") +
-  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
-                              expand = ggplot2::expansion(mult = c(0, 0.05))) +
-  ggplot2::labs(
+  geom_col(color = "#2B2D42") +
+  geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
+                    size = 2, 
+                    color = "#2B2D42") +
+  scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                              expand = expansion(mult = c(0, 0.05))) +
+  labs(
+    x = "Year Of Data Collection", 
+    y = "Percentage Prevalence of Smoking", 
+    title = "Percentage Prevalence of Smoking in The Oregon from 2019-2023",
+    subtitle = "Data Was Collected By The Center For Disease Control"
+  )
+
+vignette
+
+```
+
+### Adding ggglamr
+Using theme_glamr_white(), you are able to cleanly change the background color, the line thickness, and the background of the graph away from the ggplot defaults. 
+
+```{r adding ggglamr}
+
+vignette <- CDCUSREGIONS |> 
+  filter(LocationDesc == "Oregon") |>
+  ggplot(aes(
+    x = YearStart, 
+    y = DataValue, 
+    fill = YearStart
+  )) + 
+  geom_col(color = "#2B2D42") +
+  geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
+                    size = 2, 
+                    color = "#2B2D42") +
+  scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                              expand = expansion(mult = c(0, 0.05))) +
+  labs(
+    x = "Year Of Data Collection", 
+    y = "Percentage Prevalence of Smoking", 
+    title = "Percentage Prevalence of Smoking in The Oregon from 2019-2023",
+    subtitle = "Data Was Collected By The Center For Disease Control"
+  ) +
+    theme_glamr_white()
+
+vignette
+
+
+```
+
+### Final touch ups with theme_typography
+We can make some final changes to the theme to perfect our graph, like removing the legend that is redundant to the x axis labels, and use the theme_typography function to quickly and easily adjust the fonts. 
+
+```{r finalizing theme}
+
+vignette <- CDCUSREGIONS |> 
+  filter(LocationDesc == "Oregon") |>
+  ggplot(aes(
+    x = YearStart, 
+    y = DataValue, 
+    fill = YearStart
+  )) + 
+  geom_col(color = "#2B2D42") +
+  geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
+                    size = 2, 
+                    color = "#2B2D42") +
+  scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                              expand = expansion(mult = c(0, 0.05))) +
+  labs(
     x = "Year Of Data Collection", 
     y = "Percentage Prevalence of Smoking", 
     title = "Percentage Prevalence of Smoking in The Oregon from 2019-2023",
     subtitle = "Data Was Collected By The Center For Disease Control"
   ) +
     theme_glamr_white() +
-  ggplot2::theme(
+  theme(
     legend.position = "none",
-axis.text.x = ggplot2::element_text(hjust = 1)) +
+axis.text.x = element_text(hjust = 1)) +
 theme_typography(title_font_name = "Lora", 
-                  title_font_family = "Lora", title_size = 14, face_title = "bold") +
+                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 6)
+
+vignette
+
+```
+
+### Aligning the plot with theme_align()
+
+Using theme_align() on the default settings, we can quickly adjust the title text to left align and make the whole thing look much better. 
+
+```{r alignment}
+
+vignette <- CDCUSREGIONS |> 
+  filter(LocationDesc == "Oregon") |>
+  ggplot(aes(
+    x = YearStart, 
+    y = DataValue, 
+    fill = YearStart
+  )) + 
+  geom_col(color = "#2B2D42") +
+  geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
+                    size = 2, 
+                    color = "#2B2D42") +
+  scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                              expand = expansion(mult = c(0, 0.05))) +
+  labs(
+    x = "Year Of Data Collection", 
+    y = "Percentage Prevalence of Smoking", 
+    title = "Percentage Prevalence of Smoking in The Oregon from 2019-2023",
+    subtitle = "Data Was Collected By The Center For Disease Control"
+  ) +
+    theme_glamr_white() +
+  theme(
+    legend.position = "none",
+axis.text.x = element_text(hjust = 1)) +
+theme_typography(title_font_name = "Lora", 
+                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 6) + 
 theme_align()
 
 vignette
+
+```
 
 
 ```
