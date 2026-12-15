@@ -26,10 +26,14 @@
 
 ridgeline_preset <- function(gradient = "viridis", mean = FALSE, median = FALSE, ...) 
   {
-    
-  stopifnot(gradient %in% c(
-    "A", "B", "C", "D", "E", "F", "G", 
-    "magma", "inferno", "plasma", "viridis", "cividis", "rocket", "mako", "turbo"))
+  validgradient <- c(
+    "A", "B", "C", "D", "E", "F", "G", "H",
+    "magma", "inferno", "plasma", "viridis", "cividis", "rocket", "mako", "turbo")
+  
+  if(!is.character(gradient) ||
+     (!gradient %in% validgradient) ||
+      length(gradient) != 1 ) 
+    {stop("Invalid gradient. Please choose one of the following: A, B, C, D, E, F, G, or magma, inferno, plasma, viridis, ividis, rocket, mako, turbo")}
   
   line_fun <- function(x, ...) {
     lines <- c()
