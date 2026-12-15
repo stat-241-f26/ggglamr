@@ -27,7 +27,7 @@ ggglamr is a package that adds a quicker, more concise means of producing ggplot
 
 You can install the development version of ggglamr from [GitHub](https://github.com/) with:
 
-``` {r}
+``` {r startup, message = FALSE, warning = FALSE}
 # install.packages("pak")
 pak::pak("stat-241-f26/rPkgGrp3")
 ```
