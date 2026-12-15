@@ -4,7 +4,7 @@ Version: 0.0.0.901
 Authors@R:
     c(
     person("Maeve", "Berner", email = "maeve.berner1@gmail.com", role = c("aut", "cre")),
-    person("Ezra", "Last", email = "first.last@example.com", role = "aut")
+    person("Ezra", "Gearhart", email = "first.last@example.com", role = "aut")
     )
 Description: What the package does (one paragraph).
 License: MIT + file LICENSE

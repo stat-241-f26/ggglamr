@@ -1,7 +1,9 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# ggglamr <img src="man/figures/logo.png" align="right" height="139" />
+<img src="man/figures/logo.png" align="right" height="139" />
+
+# ggglamr
 
 <!-- badges: start -->
 
