@@ -19,38 +19,65 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of ggglamr is to ...
+## Overview
+
+ggglamr is a package that adds a quicker, more concise means of producing ggplot plots that conform to [Glamour of Graphics](https://www.youtube.com/watch?v=h5cTacaWE6I) specifications.
 
 ## Installation
 
 You can install the development version of ggglamr from [GitHub](https://github.com/) with:
 
-``` r
+``` {r}
 # install.packages("pak")
 pak::pak("stat-241-f26/rPkgGrp3")
 ```
 
-## Example
+Alternatively, you can install it from CRAN with...
 
-This is a basic example which shows you how to solve a common problem:
+## Usage
 
-```{r example}
+Most functions in ggglamr are based around ggplot's theme() functions, and they should be placed either before or after the theme() function in a ggplot call. 
+
+
+## Examples
+
+Here is an example of a plot that follows the Glamour of Graphics specifications using ggglamr:
+
+```{r pressure, echo = TRUE}
 library(ggglamr)
-## basic example code
+
+example <- CDCUSREGIONS |> 
+  dplyr::filter(YearStart == "2023") |>
+ dplyr::filter(!LocationDesc %in% c("Kentucky", "Pennsylvania")) |>
+  ggplot2::ggplot(ggplot2::aes(
+    x = stats::reorder(LocationDesc, DataValue), 
+    y = DataValue, 
+    fill = stats::reorder(LocationDesc, DataValue)
+  )) + 
+  ggplot2::geom_col(color = "#2B2D42") +
+  ggplot2::geom_text(ggplot2::aes(label = round(DataValue), y = DataValue + .5), 
+                    size = 2, 
+                    color = "#2B2D42") +
+  ggplot2::scale_y_continuous(breaks = seq(0, 30, by = 1), 
+                              expand = ggplot2::expansion(mult = c(0, 0.05))) +
+  ggplot2::labs(
+    x = "State or Territory", 
+    y = "Percentage Prevalence of Smoking", 
+    title = "Percentage Prevalence of Smoking in The US in 2023",
+    subtitle = "Data Was Collected By The Center For Disease Control",
+    caption = "Every State And Territory is Represented Except For Kentucky and Pennsylvania"
+  ) +
+    theme_glamr_white() +
+  ggplot2::theme(
+    legend.position = "none",
+axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +
+theme_typography(title_font_name = "Lora", 
+                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 6) +
+theme_align()
+
+example
+
+
 ```
 
-What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
 
-```{r cars}
-summary(cars)
-```
-
-You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
-
-```{r pressure, echo = FALSE}
-plot(pressure)
-```
-
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
