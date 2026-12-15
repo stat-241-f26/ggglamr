@@ -16,6 +16,7 @@ LazyData: true
 Imports:
     curl,
     ggplot2,
+    ggridges,
     jsonlite,
     showtext,
     sysfonts
