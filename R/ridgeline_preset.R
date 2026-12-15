@@ -1,6 +1,8 @@
 #' Ridge plot presets and better settings
 #'
 #' @param gradient Viridis palette: "A" to "H" (e.g. "magma", "viridis").
+#' @param mean Boolean that allows easy plotting of mean line 
+#' @param median Boolean that allows easy plotting of median line
 #' @param ... Passed to geom_density_ridges_gradient().
 #' @returns A list of ggplot components to add with +.
 #' @export
@@ -24,6 +26,11 @@
 
 ridgeline_preset <- function(gradient = "viridis", mean = FALSE, median = FALSE, ...) 
   {
+    
+  stopifnot(gradient %in% c(
+    "A", "B", "C", "D", "E", "F", "G", 
+    "magma", "inferno", "plasma", "viridis", "cividis", "rocket", "mako", "turbo"))
+  
   line_fun <- function(x, ...) {
     lines <- c()
     if (mean)   lines <- c(lines, mean(x))
@@ -40,8 +47,7 @@ ridgeline_preset <- function(gradient = "viridis", mean = FALSE, median = FALSE,
     ggplot2::theme(
       panel.grid = ggplot2::element_blank(),
       panel.border = ggplot2::element_blank(), 
-      axis.title.y = ggplot2::element_text(angle = 0, vjust = 1), 
-      ...)
+      axis.title.y = ggplot2::element_text(angle = 0, vjust = 1))
   )
 }
 
