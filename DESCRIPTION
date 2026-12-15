@@ -19,7 +19,8 @@ Imports:
     ggridges,
     jsonlite,
     showtext,
-    sysfonts
+    sysfonts,
+    utils
 Config/roxygen2/version: 8.1.1
 Suggests: 
     dplyr,
