@@ -1,1 +1,2 @@
-utils::globalVariables("x")
+#' @importFrom utils globalVariables
+globalVariables("x")
