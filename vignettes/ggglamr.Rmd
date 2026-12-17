@@ -23,9 +23,10 @@ knitr::opts_chunk$set(
 
 ## Set up your environment
 ```{r setup}
-library(tidyverse)
+library(ggplot2)
+library(dplyr)
 library(ggglamr)
-library(ggglamr)
+
 
 ```
 

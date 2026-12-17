@@ -1,10 +1,10 @@
 Package: ggglamr
 Title: A Package That Makes Plots That Fit The Glamor Of Graphics Specifications
-Version: 0.1.0.000
+Version: 0.1.0
 Authors@R:
     c(
     person("Maeve", "Berner", email = "maeve.berner1@gmail.com", role = c("aut", "cre")),
-    person("Ezra", "Gearhart", email = "first.last@example.com", role = "aut", "cre")
+    person("Ezra", "Gearhart", email = "ezragearhart@gmail.com", role = "aut")
     )
 Description: What the package does (one paragraph).
 License: MIT + file LICENSE
@@ -15,7 +15,6 @@ Depends:
 LazyData: true
 Imports:
     curl,
-    dplyr,
     ggplot2,
     ggridges,
     jsonlite,
@@ -24,6 +23,7 @@ Imports:
     utils
 Config/roxygen2/version: 8.1.1
 Suggests: 
+    dplyr,
     knitr,
     rmarkdown,
     testthat (>= 3.0.0)
