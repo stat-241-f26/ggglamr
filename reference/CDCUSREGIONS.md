@@ -33,4 +33,4 @@ A data frame with 275 rows and 4 columns:
 ## Source
 
 The CDC's Dataset can be found here:
-<https://https://data.cdc.gov/Chronic-Disease-Indicators/U-S-Chronic-Disease-Indicators/hksd-2xuw/about_data>
+<https://data.cdc.gov/Chronic-Disease-Indicators/U-S-Chronic-Disease-Indicators/hksd-2xuw/about_data>
