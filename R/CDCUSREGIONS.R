@@ -9,5 +9,5 @@
 #'   \item{Region}{A character that represents a Region of the United States.}
 #'   \item{YearStart}{An integer that represents a year of data collection.}
 #' }
-#' @source The CDC's Dataset can be found here: \url{https://https://data.cdc.gov/Chronic-Disease-Indicators/U-S-Chronic-Disease-Indicators/hksd-2xuw/about_data}
+#' @source The CDC's Dataset can be found here: \url{https://data.cdc.gov/Chronic-Disease-Indicators/U-S-Chronic-Disease-Indicators/hksd-2xuw/about_data}
 "CDCUSREGIONS"

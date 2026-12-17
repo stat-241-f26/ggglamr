@@ -1,12 +1,12 @@
 Package: ggglamr
-Title: A Package That Makes Plots That Fit The Glamor Of Graphics Specifications
+Title: A Package That Makes Plots That Fit The Glamour Of Graphics Specifications
 Version: 0.1.0
 Authors@R:
     c(
     person("Maeve", "Berner", email = "maeve.berner1@gmail.com", role = c("aut", "cre")),
     person("Ezra", "Gearhart", email = "ezragearhart@gmail.com", role = "aut")
     )
-Description: What the package does (one paragraph).
+Description: Provides custom 'ggplot2' themes and typography options designed to follow the Glamour of Graphics specifications.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

@@ -14,7 +14,7 @@ A data frame with 275 rows and 4 columns:
 }
 }
 \source{
-The CDC's Dataset can be found here: \url{https://https://data.cdc.gov/Chronic-Disease-Indicators/U-S-Chronic-Disease-Indicators/hksd-2xuw/about_data}
+The CDC's Dataset can be found here: \url{https://data.cdc.gov/Chronic-Disease-Indicators/U-S-Chronic-Disease-Indicators/hksd-2xuw/about_data}
 }
 \usage{
 CDCUSREGIONS
