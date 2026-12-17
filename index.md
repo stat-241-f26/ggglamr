@@ -1,7 +1,7 @@
 # ggglamr
 
-ggglamr is a package that adds a quicker, more concise means of
-producing ggplot plots that conform to [Glamour of
+ggglamr adds a quicker, more concise means of producing ggplot plots
+that conform to [Glamour of
 Graphics](https://www.youtube.com/watch?v=h5cTacaWE6I) specifications.
 
 ## Installation
@@ -12,7 +12,7 @@ You can install the development version of ggglamr from
 ``` r
 
 # install.packages("pak")
-pak::pak("stat-241-f26/rPkgGrp3")
+pak::pak("stat-241-f26/ggglamr")
 ```
 
 Alternatively, you can install it from CRAN with…
