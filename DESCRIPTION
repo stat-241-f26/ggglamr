@@ -1,5 +1,5 @@
 Package: ggglamr
-Title: A Package That Makes Plots That Fit The Glamour Of Graphics Specifications
+Title: A Package that Makes Plots that Fit the Glamour of Graphics Specifications
 Version: 0.1.0
 Authors@R:
     c(
