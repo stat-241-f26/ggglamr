@@ -6,7 +6,7 @@ This is a resubmission. In this version:
 
 ## Test Environments
 *Local Windows installation, R 4.6.1
-*win-builder (devel and release)
+*win-builder (devel)
 
 ## R CMD check results
 
