@@ -39,7 +39,7 @@ vignette <- CDCUSREGIONS |>
   )) + 
   geom_col(color = "#2B2D42") +
   geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
-                    size = 8, 
+                    size = 6, 
                     color = "#2B2D42") +
   scale_y_continuous(breaks = seq(0, 30, by = 1), 
                               expand = expansion(mult = c(0, 0.05))) +
@@ -73,7 +73,7 @@ vignette <- CDCUSREGIONS |>
   )) + 
   geom_col(color = "#2B2D42") +
   geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
-                    size = 8, 
+                    size = 6, 
                     color = "#2B2D42") +
   scale_y_continuous(breaks = seq(0, 30, by = 1), 
                               expand = expansion(mult = c(0, 0.05))) +
@@ -108,7 +108,7 @@ vignette <- CDCUSREGIONS |>
   )) + 
   geom_col(color = "#2B2D42") +
   geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
-                    size = 8, 
+                    size = 6, 
                     color = "#2B2D42") +
   scale_y_continuous(breaks = seq(0, 30, by = 1), 
                               expand = expansion(mult = c(0, 0.05))) +
@@ -123,7 +123,7 @@ vignette <- CDCUSREGIONS |>
     legend.position = "none",
 axis.text.x = element_text(hjust = 1)) +
 theme_typography(title_font_name = "Lora", 
-                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 10)
+                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 12)
 
 vignette
 ```
@@ -147,7 +147,7 @@ vignette <- CDCUSREGIONS |>
   )) + 
   geom_col(color = "#2B2D42") +
   geom_text(aes(label = round(DataValue, 1), y = DataValue + .5), 
-                    size = 8, 
+                    size = 6, 
                     color = "#2B2D42") +
   scale_y_continuous(breaks = seq(0, 30, by = 1), 
                               expand = expansion(mult = c(0, 0.05))) +
@@ -162,7 +162,7 @@ vignette <- CDCUSREGIONS |>
     legend.position = "none",
 axis.text.x = element_text(hjust = 1)) +
 theme_typography(title_font_name = "Lora", 
-                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 10) + 
+                  title_font_family = "Lora", title_size = 14, face_title = "bold", axis_text_size = 12) + 
 theme_align()
 
 vignette
