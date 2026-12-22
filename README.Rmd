@@ -27,14 +27,12 @@ ggglamr adds a quicker, more concise means of producing ggplot plots that confor
 
 ## Installation
 
-You can install the development version of ggglamr from [GitHub](https://github.com/) with:
+You can install the development version of ggglamr from [GitHub](https://github.com/stat-241-f26/ggglamr) with:
 
 ``` {r startup, message = FALSE, warning = FALSE}
 # install.packages("pak")
 pak::pak("stat-241-f26/ggglamr")
 ```
-
-Alternatively, you can install it from CRAN with...
 
 ## Usage
 

@@ -7,6 +7,8 @@ Authors@R:
     person("Ezra", "Gearhart", email = "ezragearhart@gmail.com", role = "aut")
     )
 Description: Provides custom 'ggplot2' themes and typography options designed to follow the Glamour of Graphics specifications.
+URL: https://stat-241-f26.github.io/ggglamr/, https://github.com/stat-241-f26/ggglamr
+BugReports: https://github.com/stat-241-f26/ggglamr/issues
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
