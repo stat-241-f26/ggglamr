@@ -117,87 +117,8 @@ dplyr::filter(LocationDesc == "Texas") |>
    subtitle = "Data Was Collected By The Center For Disease Control"
  ) +
  ggplot2::theme(
-   legend.position = "none")
+   legend.position = "none") +
    theme_typography()
-#> <theme>List of 5
-#>  $ axis.title   : <ggplot2::element_text>
-#>   ..@ family       : chr "Merriweather"
-#>   ..@ face         : chr "plain"
-#>   ..@ italic       : chr NA
-#>   ..@ fontweight   : num NA
-#>   ..@ fontwidth    : num NA
-#>   ..@ colour       : chr "#2B2D42"
-#>   ..@ size         : num 10
-#>   ..@ hjust        : NULL
-#>   ..@ vjust        : NULL
-#>   ..@ angle        : NULL
-#>   ..@ lineheight   : NULL
-#>   ..@ margin       : NULL
-#>   ..@ debug        : NULL
-#>   ..@ inherit.blank: logi FALSE
-#>  $ axis.text    : <ggplot2::element_text>
-#>   ..@ family       : chr "Merriweather"
-#>   ..@ face         : chr "plain"
-#>   ..@ italic       : chr NA
-#>   ..@ fontweight   : num NA
-#>   ..@ fontwidth    : num NA
-#>   ..@ colour       : chr "#2B2D42"
-#>   ..@ size         : num 8
-#>   ..@ hjust        : NULL
-#>   ..@ vjust        : NULL
-#>   ..@ angle        : NULL
-#>   ..@ lineheight   : NULL
-#>   ..@ margin       : NULL
-#>   ..@ debug        : NULL
-#>   ..@ inherit.blank: logi FALSE
-#>  $ plot.title   : <ggplot2::element_text>
-#>   ..@ family       : chr "Lora"
-#>   ..@ face         : chr "plain"
-#>   ..@ italic       : chr NA
-#>   ..@ fontweight   : num NA
-#>   ..@ fontwidth    : num NA
-#>   ..@ colour       : chr "#2B2D42"
-#>   ..@ size         : num 12
-#>   ..@ hjust        : NULL
-#>   ..@ vjust        : NULL
-#>   ..@ angle        : NULL
-#>   ..@ lineheight   : NULL
-#>   ..@ margin       : NULL
-#>   ..@ debug        : NULL
-#>   ..@ inherit.blank: logi FALSE
-#>  $ plot.subtitle: <ggplot2::element_text>
-#>   ..@ family       : chr "Lora"
-#>   ..@ face         : chr "plain"
-#>   ..@ italic       : chr NA
-#>   ..@ fontweight   : num NA
-#>   ..@ fontwidth    : num NA
-#>   ..@ colour       : chr "#2B2D42"
-#>   ..@ size         : num 10
-#>   ..@ hjust        : NULL
-#>   ..@ vjust        : NULL
-#>   ..@ angle        : NULL
-#>   ..@ lineheight   : NULL
-#>   ..@ margin       : NULL
-#>   ..@ debug        : NULL
-#>   ..@ inherit.blank: logi FALSE
-#>  $ plot.caption : <ggplot2::element_text>
-#>   ..@ family       : chr "Lora"
-#>   ..@ face         : chr "plain"
-#>   ..@ italic       : chr NA
-#>   ..@ fontweight   : num NA
-#>   ..@ fontwidth    : num NA
-#>   ..@ colour       : chr "#2B2D42"
-#>   ..@ size         : num 8
-#>   ..@ hjust        : NULL
-#>   ..@ vjust        : NULL
-#>   ..@ angle        : NULL
-#>   ..@ lineheight   : NULL
-#>   ..@ margin       : NULL
-#>   ..@ debug        : NULL
-#>   ..@ inherit.blank: logi FALSE
-#>  - attr(*, "class")= chr "gg"
-#>  @ complete: logi FALSE
-#>  @ validate: logi TRUE
  
 
 print(typography)
