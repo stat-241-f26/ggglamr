@@ -70,7 +70,7 @@ dplyr::filter(LocationDesc == "Texas") |>
    subtitle = "Data Was Collected By The Center For Disease Control"
  ) +
  ggplot2::theme(
-   legend.position = "none")
+   legend.position = "none") +
    theme_typography()
  
 
