@@ -110,27 +110,100 @@ dplyr::filter(LocationDesc == "Texas") |>
    fill = "Steelblue"
  )) + 
  ggplot2::geom_point(shape = 21, size = 2, color = "black", fill = "Steelblue") +
- ggplot2::geom_smooth(color = "Steelblue", method = "loess", span = 1.5, se = FALSE) +
- ggplot2::geom_text(ggplot2::aes(x = YearStart, y = DataValue, label = round(DataValue, 1)), 
-                                 vjust = -0.8, hjust = 0.5, family = "Lora") +
- ggplot2::scale_y_continuous(breaks = seq(0, 30, by = .5), 
-                             expand = ggplot2::expansion(mult = c(0, 0.05))) +
  ggplot2::labs(
    x = "Year", 
    y = "Percentage Prevalence of Smoking", 
-   title = "Percentage Prevalence of Smoking in Oregon from 2019 to 2023",
+   title = "Percentage Prevalence of Smoking in Texas from 2019 to 2023",
    subtitle = "Data Was Collected By The Center For Disease Control"
  ) +
  ggplot2::theme(
-   legend.position = "none",
-   axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +
+   legend.position = "none")
    theme_typography()
+#> <theme>List of 5
+#>  $ axis.title   : <ggplot2::element_text>
+#>   ..@ family       : chr "Merriweather"
+#>   ..@ face         : chr "plain"
+#>   ..@ italic       : chr NA
+#>   ..@ fontweight   : num NA
+#>   ..@ fontwidth    : num NA
+#>   ..@ colour       : chr "#2B2D42"
+#>   ..@ size         : num 10
+#>   ..@ hjust        : NULL
+#>   ..@ vjust        : NULL
+#>   ..@ angle        : NULL
+#>   ..@ lineheight   : NULL
+#>   ..@ margin       : NULL
+#>   ..@ debug        : NULL
+#>   ..@ inherit.blank: logi FALSE
+#>  $ axis.text    : <ggplot2::element_text>
+#>   ..@ family       : chr "Merriweather"
+#>   ..@ face         : chr "plain"
+#>   ..@ italic       : chr NA
+#>   ..@ fontweight   : num NA
+#>   ..@ fontwidth    : num NA
+#>   ..@ colour       : chr "#2B2D42"
+#>   ..@ size         : num 8
+#>   ..@ hjust        : NULL
+#>   ..@ vjust        : NULL
+#>   ..@ angle        : NULL
+#>   ..@ lineheight   : NULL
+#>   ..@ margin       : NULL
+#>   ..@ debug        : NULL
+#>   ..@ inherit.blank: logi FALSE
+#>  $ plot.title   : <ggplot2::element_text>
+#>   ..@ family       : chr "Lora"
+#>   ..@ face         : chr "plain"
+#>   ..@ italic       : chr NA
+#>   ..@ fontweight   : num NA
+#>   ..@ fontwidth    : num NA
+#>   ..@ colour       : chr "#2B2D42"
+#>   ..@ size         : num 12
+#>   ..@ hjust        : NULL
+#>   ..@ vjust        : NULL
+#>   ..@ angle        : NULL
+#>   ..@ lineheight   : NULL
+#>   ..@ margin       : NULL
+#>   ..@ debug        : NULL
+#>   ..@ inherit.blank: logi FALSE
+#>  $ plot.subtitle: <ggplot2::element_text>
+#>   ..@ family       : chr "Lora"
+#>   ..@ face         : chr "plain"
+#>   ..@ italic       : chr NA
+#>   ..@ fontweight   : num NA
+#>   ..@ fontwidth    : num NA
+#>   ..@ colour       : chr "#2B2D42"
+#>   ..@ size         : num 10
+#>   ..@ hjust        : NULL
+#>   ..@ vjust        : NULL
+#>   ..@ angle        : NULL
+#>   ..@ lineheight   : NULL
+#>   ..@ margin       : NULL
+#>   ..@ debug        : NULL
+#>   ..@ inherit.blank: logi FALSE
+#>  $ plot.caption : <ggplot2::element_text>
+#>   ..@ family       : chr "Lora"
+#>   ..@ face         : chr "plain"
+#>   ..@ italic       : chr NA
+#>   ..@ fontweight   : num NA
+#>   ..@ fontwidth    : num NA
+#>   ..@ colour       : chr "#2B2D42"
+#>   ..@ size         : num 8
+#>   ..@ hjust        : NULL
+#>   ..@ vjust        : NULL
+#>   ..@ angle        : NULL
+#>   ..@ lineheight   : NULL
+#>   ..@ margin       : NULL
+#>   ..@ debug        : NULL
+#>   ..@ inherit.blank: logi FALSE
+#>  - attr(*, "class")= chr "gg"
+#>  @ complete: logi FALSE
+#>  @ validate: logi TRUE
  
 
 print(typography)
-#> `geom_smooth()` using formula = 'y ~ x'
 
 
+# \donttest{
 # supply different font sizes, color, and font
 typography2 <- CDCUSREGIONS |> 
 dplyr::filter(LocationDesc == "Texas") |>
@@ -140,25 +213,14 @@ dplyr::filter(LocationDesc == "Texas") |>
    fill = "Steelblue"
  )) + 
  ggplot2::geom_point(shape = 21, size = 2, color = "black", fill = "Steelblue") +
- ggplot2::geom_smooth(color = "Steelblue", method = "loess", span = 1.5, se = FALSE) +
- ggplot2::geom_text(ggplot2::aes(x = YearStart, 
-                                 y = DataValue, 
-                                 label = round(DataValue, 1)), 
-                                 vjust = -0.8, 
-                                 hjust = 0.5, 
-                                 family = "playfair", 
-                                 color = "Steelblue") +
- ggplot2::scale_y_continuous(breaks = seq(0, 30, by = .5), 
-                             expand = ggplot2::expansion(mult = c(0, 0.05))) +
  ggplot2::labs(
    x = "Year", 
    y = "Percentage Prevalence of Smoking", 
-   title = "Percentage Prevalence of Smoking in Oregon from 2019 to 2023",
+   title = "Percentage Prevalence of Smoking in Texas from 2019 to 2023",
    subtitle = "Data Was Collected By The Center For Disease Control"
  ) +
  ggplot2::theme(
-   legend.position = "none",
-   axis.text.x = ggplot2::element_text(angle = 45, hjust = 1)) +
+   legend.position = "none") +
    theme_typography(title_font_name = "Playfair Display", 
                     title_font_family = "playfair", 
                     title_size = 16, 
@@ -166,6 +228,5 @@ dplyr::filter(LocationDesc == "Texas") |>
                     face_title = "bold.italic")
  
 
-print(typography2)
-#> `geom_smooth()` using formula = 'y ~ x'
+print(typography2)# }
 ```

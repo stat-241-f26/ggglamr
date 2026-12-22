@@ -40,6 +40,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json">
 </form></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/stat-241-f26/ggglamr/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -55,7 +56,7 @@
       <img src="../logo.png" class="logo" alt=""><h1>ggglamr</h1>
             
       
-
+      <small class="dont-index">Source: <a href="https://github.com/stat-241-f26/ggglamr/blob/main/vignettes/ggglamr.Rmd" class="external-link"><code>vignettes/ggglamr.Rmd</code></a></small>
       <div class="d-none name"><code>ggglamr.Rmd</code></div>
     </div>
 
@@ -79,7 +80,7 @@
 <span><span class="co">#&gt; The following objects are masked from 'package:base':</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt;     intersect, setdiff, setequal, union</span></span>
-<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">ggglamr</span><span class="op">)</span></span></code></pre></div>
+<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://stat-241-f26.github.io/ggglamr/" class="external-link">ggglamr</a></span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="visualizations">Visualizations<a class="anchor" aria-label="anchor" href="#visualizations"></a>
@@ -101,7 +102,7 @@ Then use ggplot2 and map your aesthetics.</p>
 <span>  <span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_bar.html" class="external-link">geom_col</a></span><span class="op">(</span>color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_text.html" class="external-link">geom_text</a></span><span class="op">(</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>label <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="va">DataValue</span>, <span class="fl">1</span><span class="op">)</span>, y <span class="op">=</span> <span class="va">DataValue</span> <span class="op">+</span> <span class="fl">.5</span><span class="op">)</span>, </span>
-<span>                    size <span class="op">=</span> <span class="fl">2</span>, </span>
+<span>                    size <span class="op">=</span> <span class="fl">6</span>, </span>
 <span>                    color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_continuous.html" class="external-link">scale_y_continuous</a></span><span class="op">(</span>breaks <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">30</span>, by <span class="op">=</span> <span class="fl">1</span><span class="op">)</span>, </span>
 <span>                              expand <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/expansion.html" class="external-link">expansion</a></span><span class="op">(</span>mult <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">0.05</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
@@ -132,7 +133,7 @@ away from the ggplot defaults.</p>
 <span>  <span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_bar.html" class="external-link">geom_col</a></span><span class="op">(</span>color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_text.html" class="external-link">geom_text</a></span><span class="op">(</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>label <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="va">DataValue</span>, <span class="fl">1</span><span class="op">)</span>, y <span class="op">=</span> <span class="va">DataValue</span> <span class="op">+</span> <span class="fl">.5</span><span class="op">)</span>, </span>
-<span>                    size <span class="op">=</span> <span class="fl">2</span>, </span>
+<span>                    size <span class="op">=</span> <span class="fl">6</span>, </span>
 <span>                    color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_continuous.html" class="external-link">scale_y_continuous</a></span><span class="op">(</span>breaks <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">30</span>, by <span class="op">=</span> <span class="fl">1</span><span class="op">)</span>, </span>
 <span>                              expand <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/expansion.html" class="external-link">expansion</a></span><span class="op">(</span>mult <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">0.05</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
@@ -165,7 +166,7 @@ fonts.</p>
 <span>  <span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_bar.html" class="external-link">geom_col</a></span><span class="op">(</span>color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_text.html" class="external-link">geom_text</a></span><span class="op">(</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>label <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="va">DataValue</span>, <span class="fl">1</span><span class="op">)</span>, y <span class="op">=</span> <span class="va">DataValue</span> <span class="op">+</span> <span class="fl">.5</span><span class="op">)</span>, </span>
-<span>                    size <span class="op">=</span> <span class="fl">2</span>, </span>
+<span>                    size <span class="op">=</span> <span class="fl">6</span>, </span>
 <span>                    color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_continuous.html" class="external-link">scale_y_continuous</a></span><span class="op">(</span>breaks <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">30</span>, by <span class="op">=</span> <span class="fl">1</span><span class="op">)</span>, </span>
 <span>                              expand <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/expansion.html" class="external-link">expansion</a></span><span class="op">(</span>mult <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">0.05</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
@@ -180,7 +181,7 @@ fonts.</p>
 <span>    legend.position <span class="op">=</span> <span class="st">"none"</span>,</span>
 <span>axis.text.x <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/element.html" class="external-link">element_text</a></span><span class="op">(</span>hjust <span class="op">=</span> <span class="fl">1</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
 <span><span class="fu"><a href="../reference/theme_typography.html">theme_typography</a></span><span class="op">(</span>title_font_name <span class="op">=</span> <span class="st">"Lora"</span>, </span>
-<span>                  title_font_family <span class="op">=</span> <span class="st">"Lora"</span>, title_size <span class="op">=</span> <span class="fl">14</span>, face_title <span class="op">=</span> <span class="st">"bold"</span>, axis_text_size <span class="op">=</span> <span class="fl">6</span><span class="op">)</span></span>
+<span>                  title_font_family <span class="op">=</span> <span class="st">"Lora"</span>, title_size <span class="op">=</span> <span class="fl">14</span>, face_title <span class="op">=</span> <span class="st">"bold"</span>, axis_text_size <span class="op">=</span> <span class="fl">8</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">vignette</span></span></code></pre></div>
 <p><img src="ggglamr_files/figure-html/finalizing%20theme-1.png" class="r-plt" alt="" width="100%"></p>
@@ -202,7 +203,7 @@ better.</p>
 <span>  <span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_bar.html" class="external-link">geom_col</a></span><span class="op">(</span>color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_text.html" class="external-link">geom_text</a></span><span class="op">(</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>label <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="va">DataValue</span>, <span class="fl">1</span><span class="op">)</span>, y <span class="op">=</span> <span class="va">DataValue</span> <span class="op">+</span> <span class="fl">.5</span><span class="op">)</span>, </span>
-<span>                    size <span class="op">=</span> <span class="fl">2</span>, </span>
+<span>                    size <span class="op">=</span> <span class="fl">6</span>, </span>
 <span>                    color <span class="op">=</span> <span class="st">"#2B2D42"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_continuous.html" class="external-link">scale_y_continuous</a></span><span class="op">(</span>breaks <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">30</span>, by <span class="op">=</span> <span class="fl">1</span><span class="op">)</span>, </span>
 <span>                              expand <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/expansion.html" class="external-link">expansion</a></span><span class="op">(</span>mult <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">0.05</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
@@ -217,7 +218,7 @@ better.</p>
 <span>    legend.position <span class="op">=</span> <span class="st">"none"</span>,</span>
 <span>axis.text.x <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/element.html" class="external-link">element_text</a></span><span class="op">(</span>hjust <span class="op">=</span> <span class="fl">1</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span>
 <span><span class="fu"><a href="../reference/theme_typography.html">theme_typography</a></span><span class="op">(</span>title_font_name <span class="op">=</span> <span class="st">"Lora"</span>, </span>
-<span>                  title_font_family <span class="op">=</span> <span class="st">"Lora"</span>, title_size <span class="op">=</span> <span class="fl">14</span>, face_title <span class="op">=</span> <span class="st">"bold"</span>, axis_text_size <span class="op">=</span> <span class="fl">6</span><span class="op">)</span> <span class="op">+</span> </span>
+<span>                  title_font_family <span class="op">=</span> <span class="st">"Lora"</span>, title_size <span class="op">=</span> <span class="fl">14</span>, face_title <span class="op">=</span> <span class="st">"bold"</span>, axis_text_size <span class="op">=</span> <span class="fl">8</span><span class="op">)</span> <span class="op">+</span> </span>
 <span><span class="fu"><a href="../reference/theme_align.html">theme_align</a></span><span class="op">(</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">vignette</span></span></code></pre></div>

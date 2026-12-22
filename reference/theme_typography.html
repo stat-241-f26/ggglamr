@@ -19,6 +19,7 @@
 <li class="active nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json"></form></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/stat-241-f26/ggglamr/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul></div>
 
 
@@ -27,7 +28,7 @@
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../logo.png" class="logo" alt=""><h1>Quickly Make Plot Fonts Easy to Read and Aesthetically Pleasing</h1>
-
+      <small class="dont-index">Source: <a href="https://github.com/stat-241-f26/ggglamr/blob/main/R/theme_typography.R" class="external-link"><code>R/theme_typography.R</code></a></small>
       <div class="d-none name"><code>theme_typography.Rd</code></div>
     </div>
 
@@ -126,27 +127,100 @@
 <span class="r-in"><span>   fill <span class="op">=</span> <span class="st">"Steelblue"</span></span></span>
 <span class="r-in"><span> <span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span></span>
 <span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_point.html" class="external-link">geom_point</a></span><span class="op">(</span>shape <span class="op">=</span> <span class="fl">21</span>, size <span class="op">=</span> <span class="fl">2</span>, color <span class="op">=</span> <span class="st">"black"</span>, fill <span class="op">=</span> <span class="st">"Steelblue"</span><span class="op">)</span> <span class="op">+</span></span></span>
-<span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_smooth.html" class="external-link">geom_smooth</a></span><span class="op">(</span>color <span class="op">=</span> <span class="st">"Steelblue"</span>, method <span class="op">=</span> <span class="st">"loess"</span>, span <span class="op">=</span> <span class="fl">1.5</span>, se <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span> <span class="op">+</span></span></span>
-<span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_text.html" class="external-link">geom_text</a></span><span class="op">(</span><span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>x <span class="op">=</span> <span class="va">YearStart</span>, y <span class="op">=</span> <span class="va">DataValue</span>, label <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="va">DataValue</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span>, </span></span>
-<span class="r-in"><span>                                 vjust <span class="op">=</span> <span class="op">-</span><span class="fl">0.8</span>, hjust <span class="op">=</span> <span class="fl">0.5</span>, family <span class="op">=</span> <span class="st">"Lora"</span><span class="op">)</span> <span class="op">+</span></span></span>
-<span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_continuous.html" class="external-link">scale_y_continuous</a></span><span class="op">(</span>breaks <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">30</span>, by <span class="op">=</span> <span class="fl">.5</span><span class="op">)</span>, </span></span>
-<span class="r-in"><span>                             expand <span class="op">=</span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/expansion.html" class="external-link">expansion</a></span><span class="op">(</span>mult <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">0.05</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span></span>
 <span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/labs.html" class="external-link">labs</a></span><span class="op">(</span></span></span>
 <span class="r-in"><span>   x <span class="op">=</span> <span class="st">"Year"</span>, </span></span>
 <span class="r-in"><span>   y <span class="op">=</span> <span class="st">"Percentage Prevalence of Smoking"</span>, </span></span>
-<span class="r-in"><span>   title <span class="op">=</span> <span class="st">"Percentage Prevalence of Smoking in Oregon from 2019 to 2023"</span>,</span></span>
+<span class="r-in"><span>   title <span class="op">=</span> <span class="st">"Percentage Prevalence of Smoking in Texas from 2019 to 2023"</span>,</span></span>
 <span class="r-in"><span>   subtitle <span class="op">=</span> <span class="st">"Data Was Collected By The Center For Disease Control"</span></span></span>
 <span class="r-in"><span> <span class="op">)</span> <span class="op">+</span></span></span>
 <span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/theme.html" class="external-link">theme</a></span><span class="op">(</span></span></span>
-<span class="r-in"><span>   legend.position <span class="op">=</span> <span class="st">"none"</span>,</span></span>
-<span class="r-in"><span>   axis.text.x <span class="op">=</span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/element.html" class="external-link">element_text</a></span><span class="op">(</span>angle <span class="op">=</span> <span class="fl">45</span>, hjust <span class="op">=</span> <span class="fl">1</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span></span>
+<span class="r-in"><span>   legend.position <span class="op">=</span> <span class="st">"none"</span><span class="op">)</span></span></span>
 <span class="r-in"><span>   <span class="fu">theme_typography</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> &lt;theme&gt;List of 5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  $ axis.title   : &lt;ggplot2::element_text&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ family       : chr "Merriweather"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ face         : chr "plain"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ italic       : chr NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontweight   : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontwidth    : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ colour       : chr "#2B2D42"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ size         : num 10</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ hjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ vjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ angle        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ lineheight   : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ margin       : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ debug        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ inherit.blank: logi FALSE</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  $ axis.text    : &lt;ggplot2::element_text&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ family       : chr "Merriweather"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ face         : chr "plain"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ italic       : chr NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontweight   : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontwidth    : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ colour       : chr "#2B2D42"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ size         : num 8</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ hjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ vjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ angle        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ lineheight   : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ margin       : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ debug        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ inherit.blank: logi FALSE</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  $ plot.title   : &lt;ggplot2::element_text&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ family       : chr "Lora"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ face         : chr "plain"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ italic       : chr NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontweight   : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontwidth    : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ colour       : chr "#2B2D42"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ size         : num 12</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ hjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ vjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ angle        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ lineheight   : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ margin       : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ debug        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ inherit.blank: logi FALSE</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  $ plot.subtitle: &lt;ggplot2::element_text&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ family       : chr "Lora"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ face         : chr "plain"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ italic       : chr NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontweight   : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontwidth    : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ colour       : chr "#2B2D42"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ size         : num 10</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ hjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ vjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ angle        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ lineheight   : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ margin       : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ debug        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ inherit.blank: logi FALSE</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  $ plot.caption : &lt;ggplot2::element_text&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ family       : chr "Lora"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ face         : chr "plain"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ italic       : chr NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontweight   : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ fontwidth    : num NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ colour       : chr "#2B2D42"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ size         : num 8</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ hjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ vjust        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ angle        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ lineheight   : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ margin       : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ debug        : NULL</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   ..@ inherit.blank: logi FALSE</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  - attr(*, "class")= chr "gg"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  @ complete: logi FALSE</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  @ validate: logi TRUE</span>
 <span class="r-in"><span> </span></span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">typography</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> `geom_smooth()` using formula = 'y ~ x'</span>
 <span class="r-plt img"><img src="theme_typography-1.png" alt="" width="700" height="433"></span>
 <span class="r-in"><span></span></span>
+<span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># supply different font sizes, color, and font</span></span></span>
 <span class="r-in"><span><span class="va">typography2</span> <span class="op">&lt;-</span> <span class="va">CDCUSREGIONS</span> <span class="op">|&gt;</span> </span></span>
 <span class="r-in"><span><span class="fu">dplyr</span><span class="fu">::</span><span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="va">LocationDesc</span> <span class="op">==</span> <span class="st">"Texas"</span><span class="op">)</span> <span class="op">|&gt;</span></span></span>
@@ -156,25 +230,14 @@
 <span class="r-in"><span>   fill <span class="op">=</span> <span class="st">"Steelblue"</span></span></span>
 <span class="r-in"><span> <span class="op">)</span><span class="op">)</span> <span class="op">+</span> </span></span>
 <span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_point.html" class="external-link">geom_point</a></span><span class="op">(</span>shape <span class="op">=</span> <span class="fl">21</span>, size <span class="op">=</span> <span class="fl">2</span>, color <span class="op">=</span> <span class="st">"black"</span>, fill <span class="op">=</span> <span class="st">"Steelblue"</span><span class="op">)</span> <span class="op">+</span></span></span>
-<span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_smooth.html" class="external-link">geom_smooth</a></span><span class="op">(</span>color <span class="op">=</span> <span class="st">"Steelblue"</span>, method <span class="op">=</span> <span class="st">"loess"</span>, span <span class="op">=</span> <span class="fl">1.5</span>, se <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span> <span class="op">+</span></span></span>
-<span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_text.html" class="external-link">geom_text</a></span><span class="op">(</span><span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/aes.html" class="external-link">aes</a></span><span class="op">(</span>x <span class="op">=</span> <span class="va">YearStart</span>, </span></span>
-<span class="r-in"><span>                                 y <span class="op">=</span> <span class="va">DataValue</span>, </span></span>
-<span class="r-in"><span>                                 label <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="va">DataValue</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span>, </span></span>
-<span class="r-in"><span>                                 vjust <span class="op">=</span> <span class="op">-</span><span class="fl">0.8</span>, </span></span>
-<span class="r-in"><span>                                 hjust <span class="op">=</span> <span class="fl">0.5</span>, </span></span>
-<span class="r-in"><span>                                 family <span class="op">=</span> <span class="st">"playfair"</span>, </span></span>
-<span class="r-in"><span>                                 color <span class="op">=</span> <span class="st">"Steelblue"</span><span class="op">)</span> <span class="op">+</span></span></span>
-<span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/scale_continuous.html" class="external-link">scale_y_continuous</a></span><span class="op">(</span>breaks <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">30</span>, by <span class="op">=</span> <span class="fl">.5</span><span class="op">)</span>, </span></span>
-<span class="r-in"><span>                             expand <span class="op">=</span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/expansion.html" class="external-link">expansion</a></span><span class="op">(</span>mult <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0</span>, <span class="fl">0.05</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span></span>
 <span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/labs.html" class="external-link">labs</a></span><span class="op">(</span></span></span>
 <span class="r-in"><span>   x <span class="op">=</span> <span class="st">"Year"</span>, </span></span>
 <span class="r-in"><span>   y <span class="op">=</span> <span class="st">"Percentage Prevalence of Smoking"</span>, </span></span>
-<span class="r-in"><span>   title <span class="op">=</span> <span class="st">"Percentage Prevalence of Smoking in Oregon from 2019 to 2023"</span>,</span></span>
+<span class="r-in"><span>   title <span class="op">=</span> <span class="st">"Percentage Prevalence of Smoking in Texas from 2019 to 2023"</span>,</span></span>
 <span class="r-in"><span>   subtitle <span class="op">=</span> <span class="st">"Data Was Collected By The Center For Disease Control"</span></span></span>
 <span class="r-in"><span> <span class="op">)</span> <span class="op">+</span></span></span>
 <span class="r-in"><span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/theme.html" class="external-link">theme</a></span><span class="op">(</span></span></span>
-<span class="r-in"><span>   legend.position <span class="op">=</span> <span class="st">"none"</span>,</span></span>
-<span class="r-in"><span>   axis.text.x <span class="op">=</span> <span class="fu">ggplot2</span><span class="fu">::</span><span class="fu"><a href="https://ggplot2.tidyverse.org/reference/element.html" class="external-link">element_text</a></span><span class="op">(</span>angle <span class="op">=</span> <span class="fl">45</span>, hjust <span class="op">=</span> <span class="fl">1</span><span class="op">)</span><span class="op">)</span> <span class="op">+</span></span></span>
+<span class="r-in"><span>   legend.position <span class="op">=</span> <span class="st">"none"</span><span class="op">)</span> <span class="op">+</span></span></span>
 <span class="r-in"><span>   <span class="fu">theme_typography</span><span class="op">(</span>title_font_name <span class="op">=</span> <span class="st">"Playfair Display"</span>, </span></span>
 <span class="r-in"><span>                    title_font_family <span class="op">=</span> <span class="st">"playfair"</span>, </span></span>
 <span class="r-in"><span>                    title_size <span class="op">=</span> <span class="fl">16</span>, </span></span>
@@ -182,8 +245,7 @@
 <span class="r-in"><span>                    face_title <span class="op">=</span> <span class="st">"bold.italic"</span><span class="op">)</span></span></span>
 <span class="r-in"><span> </span></span>
 <span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">typography2</span><span class="op">)</span></span></span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> `geom_smooth()` using formula = 'y ~ x'</span>
+<span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">typography2</span><span class="op">)</span><span class="co"># }</span></span></span>
 <span class="r-plt img"><img src="theme_typography-2.png" alt="" width="700" height="433"></span>
 </code></pre></div>
     </div>

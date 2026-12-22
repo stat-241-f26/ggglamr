@@ -7,15 +7,13 @@ Graphics](https://www.youtube.com/watch?v=h5cTacaWE6I) specifications.
 ## Installation
 
 You can install the development version of ggglamr from
-[GitHub](https://github.com/) with:
+[GitHub](https://github.com/stat-241-f26/ggglamr) with:
 
 ``` r
 
 # install.packages("pak")
 pak::pak("stat-241-f26/ggglamr")
 ```
-
-Alternatively, you can install it from CRAN with…
 
 ## Usage
 
